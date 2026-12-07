@@ -1,1 +1,12 @@
-
+{
+  "version": "2.0.0",
+  "release_date": "2026-12-07",
+  "mandatory": false,
+  "changelog": [
+    "Versión inicial comercial de ALERTCAM v2.0",
+    "Análisis paralelo acelerado por GPU y Modo Ligero para CPU",
+    "Generación de Informes PDF con doble evidencia y trazabilidad"
+  ],
+  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.0.0/ALERTCAM_Setup_v2.0.0.exe",
+  "sha256": ""
+}
