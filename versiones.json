@@ -1,9 +1,13 @@
 {
-  "version": "2.2.0",
-  "release_date": "2026-12-08",
-  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.2.0/ALERTCAM_Setup_v2.2.0.exe",
-  "sha256": "00bcf02c5f4d0752c02e92c2327252a7d4100098a02fee5c4bf37216764ee114",
-  "size_mb": 521.3,
-  "changelog": "• Nueva interfaz ultra-simplificada con barra lateral desplegable al pasar sobre iconos y modo Claro/Oscuro instantáneo sin parpadeo.\n• Auto-selección inteligente de modelos IA según hardware (ECO 2x Rápido / ESTÁNDAR 2x IA / ULTRA 4x IA bajo demanda con tiling 256px).\n• Corrección crítica de estabilidad GPU DirectML (nvwgf2umx.dll) al analizar videos con Escalar IA 2x/4x.\n• Control estricto de memoria RAM (miniaturas <= 320x180 px, throttling UI 250 ms y limpieza por video).\n• Activación exclusiva mediante clave oficial RSA-2048.",
-  "mandatory": false
+    "version":  "2.3.0",
+    "release_date":  "2026-12-08",
+    "mandatory":  true,
+    "download_url":  "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.3.0/ALERTCAM_Setup_v2.3.0.exe",
+    "sha256":  "f2030f04f598b90c588492db6dde867a92869904761d4d88f27a9345af406ef0",
+    "changelog":  [
+                      "Verificacion obligatoria de actualizaciones al arranque conectada a GitHub Releases (con respaldo offline tras 1.5 s).",
+                      "Analisis ultrarrapido en 1080p 30/60 FPS: salto inteligente por FPS con cap.grab()/cap.retrieve() (5 fps en modo Rapido, 9 fps en normal) y cierre inmediato en 100% -\u003e Listo.",
+                      "Reescalado IA 4x solo sobre el sujeto (ROI +30%), modelo Singleton precargado en GPU (FP16) y exportacion PDF veloz (\u003c= 1400 px, JPEG calidad 88).",
+                      "Nuevo Modo Ligero (PC Modesto / Bajo Consumo) en Configuracion IA: logo estatico, vista previa cada 1.5 s, 4 fps (416px) y escalado rapido sin VRAM."
+                  ]
 }
