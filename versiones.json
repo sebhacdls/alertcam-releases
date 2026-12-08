@@ -1,14 +1,9 @@
 {
-  "version": "2.1.1",
-  "release_date": "2026-12-07",
-  "mandatory": false,
-  "changelog": [
-    "Optimización Zero-Bloat de disco: borra temporales .DAV inmediatamente al finalizar cada video",
-    "Limpieza automática de caché temporal, carpetas legadas y residuos del actualizador al iniciar y cerrar",
-    "Nuevo indicador de tamaño de caché y botón manual 'Limpiar Caché' en el panel inferior izquierdo",
-    "Capturas Best-Shot ligeras en JPEG calidad 90 y exportación de clips bajo demanda con FFmpeg (-c copy)",
-    "Incluye sistema de Licencias RSA-2048 por Hardware (HWID) y auto-ajuste de hardware en 3 niveles"
-  ],
-  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.1.1/ALERTCAM_Setup_v2.1.1.exe",
-  "sha256": "266b44821dc85a5c789cddf9601ea3982494f5e2be5e78d75e2e4fca2dfc8edd"
+  "version": "2.2.0",
+  "release_date": "2026-12-08",
+  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.2.0/ALERTCAM_Setup_v2.2.0.exe",
+  "sha256": "00bcf02c5f4d0752c02e92c2327252a7d4100098a02fee5c4bf37216764ee114",
+  "size_mb": 521.3,
+  "changelog": "• Nueva interfaz ultra-simplificada con barra lateral desplegable al pasar sobre iconos y modo Claro/Oscuro instantáneo sin parpadeo.\n• Auto-selección inteligente de modelos IA según hardware (ECO 2x Rápido / ESTÁNDAR 2x IA / ULTRA 4x IA bajo demanda con tiling 256px).\n• Corrección crítica de estabilidad GPU DirectML (nvwgf2umx.dll) al analizar videos con Escalar IA 2x/4x.\n• Control estricto de memoria RAM (miniaturas <= 320x180 px, throttling UI 250 ms y limpieza por video).\n• Activación exclusiva mediante clave oficial RSA-2048.",
+  "mandatory": false
 }
