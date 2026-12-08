@@ -1,14 +1,14 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "release_date": "2026-12-07",
   "mandatory": false,
   "changelog": [
-    "Sistema profesional de Licencias y Activación por Hardware (HWID) 100% offline con firma RSA-2048",
-    "Prueba gratuita de 7 días por equipo y protección anti-manipulación de fecha del sistema",
-    "Auto-ajuste inteligente de hardware en 3 niveles (Modo Ligero CPU, Equilibrado y Alto Rendimiento GPU)",
-    "Protección contra fugas de RAM/VRAM y persistencia blindada en %APPDATA%\\ALERTCAM\\",
-    "Actualizador automático conectado a GitHub Releases con verificación SHA-256"
+    "Optimización Zero-Bloat de disco: borra temporales .DAV inmediatamente al finalizar cada video",
+    "Limpieza automática de caché temporal, carpetas legadas y residuos del actualizador al iniciar y cerrar",
+    "Nuevo indicador de tamaño de caché y botón manual 'Limpiar Caché' en el panel inferior izquierdo",
+    "Capturas Best-Shot ligeras en JPEG calidad 90 y exportación de clips bajo demanda con FFmpeg (-c copy)",
+    "Incluye sistema de Licencias RSA-2048 por Hardware (HWID) y auto-ajuste de hardware en 3 niveles"
   ],
-  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.1.0/ALERTCAM_Setup_v2.1.0.exe",
-  "sha256": "f6623cfc1f5941f692d5f893feaa0c9becd0decec1f1ad348ec13166be54fd79"
+  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.1.1/ALERTCAM_Setup_v2.1.1.exe",
+  "sha256": "266b44821dc85a5c789cddf9601ea3982494f5e2be5e78d75e2e4fca2dfc8edd"
 }
