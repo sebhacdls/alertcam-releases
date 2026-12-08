@@ -1,12 +1,14 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "release_date": "2026-12-07",
   "mandatory": false,
   "changelog": [
-    "Versión inicial comercial de ALERTCAM v2.0",
-    "Análisis paralelo acelerado por GPU y Modo Ligero para CPU",
-    "Generación de Informes PDF con doble evidencia y trazabilidad"
+    "Sistema profesional de Licencias y Activación por Hardware (HWID) 100% offline con firma RSA-2048",
+    "Prueba gratuita de 7 días por equipo y protección anti-manipulación de fecha del sistema",
+    "Auto-ajuste inteligente de hardware en 3 niveles (Modo Ligero CPU, Equilibrado y Alto Rendimiento GPU)",
+    "Protección contra fugas de RAM/VRAM y persistencia blindada en %APPDATA%\\ALERTCAM\\",
+    "Actualizador automático conectado a GitHub Releases con verificación SHA-256"
   ],
-  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.0.0/ALERTCAM_Setup_v2.0.0.exe",
-  "sha256": ""
+  "download_url": "https://github.com/sebhacdls/alertcam-releases/releases/download/v2.1.0/ALERTCAM_Setup_v2.1.0.exe",
+  "sha256": "f6623cfc1f5941f692d5f893feaa0c9becd0decec1f1ad348ec13166be54fd79"
 }
